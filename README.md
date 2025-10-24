@@ -1,18 +1,25 @@
-# subhendu-panda-churn-prediction
+# Customer Churn Prediction
 
-To run the complete solution:
-1. Install dependencies:
-bash
+## Quick Start
+
+### 1. Install Dependencies
+```bash
 pip install -r requirements.txt
-1. Train models and generate insights:
-bash
+```
+
+### 2. Train Models
+```bash
 python churn_modeling.py
 python business_insights.py
-1. Start the API service:
-bash
+```
+
+### 3. Start API
+```bash
 python app.py
-1. Test the API:
-bash
+```
+
+### 4. Test API
+```bash
 curl -X POST http://localhost:5000/predict_churn \
   -H "Content-Type: application/json" \
   -d '{
@@ -31,16 +38,10 @@ curl -X POST http://localhost:5000/predict_churn \
     "MonthlyCharges": 73.53,
     "TotalCharges": 5294.21
   }'
-1. Build and run with Docker:
-bash
+```
+
+### 5. Docker (Optional)
+```bash
 docker build -t churn-prediction-api .
 docker run -p 5000:5000 churn-prediction-api
-
-
-
-
-
-
-
-
-
+```
